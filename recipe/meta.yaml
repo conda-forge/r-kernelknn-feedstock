@@ -1,4 +1,4 @@
-{% set version = "1.1.6" %}
+{% set version = "1.1.7" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/KernelKnn_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/KernelKnn/KernelKnn_{{ version }}.tar.gz
-  sha256: faed5c523cf9cb2f2476b268a9bd701af852d715a1dd257b1fce0345af3f764e
+  sha256: 77f5ad0d49c8ca64f4f52ce99b16be7cc727585f37c0dd0bcdfc8e604b09c919
 
 build:
-  number: 1
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
