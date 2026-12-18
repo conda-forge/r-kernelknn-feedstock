@@ -3,7 +3,7 @@
 
 package:
   name: r-kernelknn
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: faed5c523cf9cb2f2476b268a9bd701af852d715a1dd257b1fce0345af3f764e
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
